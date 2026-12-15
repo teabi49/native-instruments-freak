@@ -75,3 +75,4 @@ Yes. A standalone executable is included next to the plugin, with MIDI input sel
 Native Instruments Freak is a product of Native Instruments GmbH. Windows, VST, and AAX are trademarks of their respective owners. Product name, version numbering, and release dates shown here are for reference and may differ from the official distribution channel.
 
 <!-- m:e2ec4b9fae -->
+
